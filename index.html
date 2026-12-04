@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop Rinal's Looks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm creator link-in-bio, made to tap on a phone
+   IDEA: a postcard travel journal: the cover lists every look as a photo postcard; each opens its own shop page
+   PICTURE: her own travel photos (cover + reel thumbnails + product close-ups of her wearing them); hand-drawn travel doodles on the paper
+   COLOUR and TYPE: white paper, signature red #c8102e, caption yellow #ffd300; Montserrat 800/900 + Inter
+   LAYOUT: one centred column up to 720px; home = hero, channels, filters, 2-3 column reel grid; reel page = photo, watch buttons, product grid, channels */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141012);--card:light-dark(#fff,#1d1619);--ink:light-dark(#1b1416,#f6eef0);--mute:light-dark(#6b5a5f,#bba9ae);--red:#c8102e;--yel:#ffd300;--line:light-dark(#efdde0,#392a30);--doodle:light-dark(#c8102e,#ff6b7d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;font-weight:900;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.paper{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.13;color:var(--doodle)}
+.paper svg{width:100%;height:100%}
+</style>
+<div class="paper" aria-hidden="true">
+  <svg><defs>
+    <pattern id="dd" width="360" height="360" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M30 60 l46 -16 l-10 22 l-12 -4 Z M66 66 l-6 14 l-6 -12"/>
+        <path d="M96 52 C150 30 170 110 230 80" stroke-dasharray="5 7"/>
+        <path d="M268 40 c-8 -14 -28 -6 -22 10 c4 10 22 20 22 20 s18 -10 22 -20 c6 -16 -14 -24 -22 -10 Z"/>
+        <rect x="40" y="150" width="54" height="40" rx="8"/><circle cx="67" cy="170" r="11"/><path d="M52 150 v-6 h14 v6"/>
+        <path d="M168 150 l8 16 l18 3 l-13 12 l3 18 l-16 -9 l-16 9 l3 -18 l-13 -12 l18 -3 Z"/>
+        <rect x="262" y="140" width="56" height="44" rx="6"/><path d="M272 140 v-10 h36 v10 M262 162 h56"/>
+        <path d="M30 280 h60 M42 280 l14 -40 l14 40 M50 258 h12"/>
+        <circle cx="180" cy="280" r="26"/><path d="M154 280 h52 M180 254 c-12 14 -12 38 0 52 c12 -14 12 -38 0 -52"/>
+        <path d="M262 300 c20 -30 50 -30 70 0" stroke-dasharray="4 6"/><circle cx="332" cy="300" r="5"/>
+      </g>
+    </pattern></defs><rect width="100%" height="100%" fill="url(#dd)"/></svg>
+</div>
+
+<style>
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#c8102e00 15%,#c8102ecc 70%,#8e0a20 100%)}
+.hero .in{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:80px 20px 26px;min-height:min(62vh,520px);display:flex;flex-direction:column;justify-content:flex-end}
+.hero h1{font-size:clamp(40px,11vw,62px)}
+.hero h1 mark{background:none;color:var(--yel)}
+.hero p{margin:10px 0 0;font-size:17px;max-width:34ch}
+.post{position:absolute;top:18px;right:18px;width:86px;height:100px;border:3px dashed #fff;border-radius:6px;display:grid;place-items:center;text-align:center;font:900 12px/1.2 Montserrat,sans-serif;transform:rotate(6deg);background:#ffffff22;z-index:1}
+</style>
+<header class="hero" id="hero">
+  <img class="bg" src="img/hero.webp" alt="Rinal on the Quebec ferry in her red outfit" width="900" height="1600">
+  <div class="post" aria-hidden="true">TRAVEL<br>LOOKS</div>
+  <div class="in">
+    <h1>Shop Rinal's <mark>looks</mark></h1>
+    <p>Tap a look to see everything I wore in it. Shopping through these links supports my work. Thank you!</p>
+  </div>
+</header>
+
+<style>
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 48px}
+.socials{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.socials a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:7px 14px 7px 10px;border-radius:99px;background:var(--card);border:1.5px solid var(--line);text-decoration:none;font-weight:600;font-size:14px}
+.socials a:hover{border-color:var(--red)}
+.socials svg{width:20px;height:20px;flex:none}
+.socials .sn{display:flex;flex-direction:column;line-height:1.15}.socials .sn b{font:800 14px Montserrat,sans-serif}.socials .sn small{font-size:11.5px;color:var(--mute)}
+.follow .socials .sn small{color:#6b5a5f}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0;padding:12px;border-radius:16px;background:light-dark(#fff7d6,#2b2614);border:1.5px dashed #e0b800}
+.share .sl{font:800 13px Montserrat,sans-serif;margin-right:4px;width:100%}
+.sb{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 12px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 13px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.sb:hover{border-color:var(--red)}.sb svg{width:16px;height:16px;flex:none}
+.tools{margin:16px 0 4px}
+.tools input{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:46px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.chips button{flex:none;font:600 14px Inter,sans-serif;min-height:40px;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+.reels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+@media(min-width:560px){.reels{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.reel{position:relative;display:block;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:#000;box-shadow:0 6px 16px #0002;transition:transform .15s}
+.reel:hover{transform:translateY(-3px)}
+.reel img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.reel .cap{position:absolute;inset:auto 0 0 0;padding:40px 10px 10px;background:linear-gradient(transparent,#000c)}
+.reel h3{font-size:15px;line-height:1.15}
+.reel .sub{font-size:12px;opacity:.9;margin-top:4px}
+.reel .play{position:absolute;top:8px;right:8px;background:var(--yel);color:#1b1416;font:800 11px Montserrat,sans-serif;padding:4px 8px;border-radius:99px}
+.more{display:block;margin:24px auto 0;font:800 15px Montserrat,sans-serif;min-height:48px;padding:12px 24px;border-radius:99px;border:2px solid var(--red);background:var(--bg);color:var(--red);cursor:pointer}
+.empty{color:var(--mute);text-align:center;padding:28px 0}
+</style>
+<main class="wrap" id="home">
+  <nav class="socials" aria-label="Rinal's channels" data-socials></nav>
+  <div id="homeShare"></div>
+  <div class="tools"><label for="q" style="position:absolute;left:-9999px">Search looks</label><input id="q" type="search" placeholder="Search a city, outfit or item"></div>
+  <div class="chips" id="chips" role="group" aria-label="Filter by place"></div>
+  <p class="note">As an Amazon Associate I earn from qualifying purchases. Links are paid links (#ad).</p>
+  <section class="reels" id="reels" aria-live="polite"></section>
+  <button class="more" id="more" hidden>Show more looks</button>
+</main>
+
+<style>
+.detail{max-width:720px;margin:0 auto;padding:12px 16px 48px}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px 8px 10px;border-radius:99px;background:var(--card);border:1.5px solid var(--line);text-decoration:none;font-weight:700}
+.dhead{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:16px;align-items:end;margin-top:16px}
+.dhead img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;box-shadow:0 10px 24px #0003;transform:rotate(-2deg);border:6px solid #fff}
+.dhead .meta{font-size:13px;color:var(--mute);margin-bottom:6px}
+.dhead h2{font-size:clamp(24px,6vw,34px)}
+.dhead h2 em{font-style:normal;background:linear-gradient(transparent 58%,var(--yel) 58%)}
+.watch{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.watch a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:99px;background:var(--red);color:#fff;text-decoration:none;font:800 14px Montserrat,sans-serif}
+.watch svg{width:16px;height:16px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13px;color:var(--mute);margin:22px 0 10px}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:560px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.grid a{display:flex;flex-direction:column;height:100%;text-decoration:none;background:var(--card);border:1.5px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .15s,border-color .15s}
+.grid a:hover{transform:translateY(-2px);border-color:var(--red)}
+.grid .ph{position:relative}
+.grid .ph img{width:100%;aspect-ratio:1;object-fit:cover}
+.grid .ph .noimg{aspect-ratio:1;display:grid;place-items:center;background:light-dark(#fff2f4,#2a1d22);color:var(--red);font:900 15px Montserrat,sans-serif;text-align:center;padding:12px}
+.badge{position:absolute;left:8px;bottom:8px;font:800 11px Montserrat,sans-serif;padding:4px 9px;border-radius:99px}
+.badge.exact{background:var(--yel);color:#1b1416}
+.galt{font:800 12px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin:18px 0 8px}
+.gal{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory}
+.gal button{flex:0 0 auto;width:100px;aspect-ratio:9/16;border:3px solid #fff;padding:0;border-radius:14px;overflow:hidden;cursor:zoom-in;scroll-snap-align:start;box-shadow:0 4px 14px rgba(0,0,0,.18);background:#eee}
+.gal button img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
+.gal button:hover img{transform:scale(1.06)}
+.dhead>img.zoom{cursor:zoom-in}
+.lb{position:fixed;inset:0;background:rgba(15,10,12,.92);display:flex;align-items:center;justify-content:center;z-index:99}
+.lb[hidden]{display:none}
+.lb img{max-width:94vw;max-height:88vh;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.lb button{position:absolute;background:rgba(255,255,255,.18);color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:26px;line-height:1;cursor:pointer}
+.lb button[hidden]{display:none}
+.lb .x{top:14px;right:14px}.lb .pv{left:12px;top:50%;transform:translateY(-50%)}.lb .nx{right:12px;top:50%;transform:translateY(-50%)}
+.lb .ct{position:absolute;bottom:14px;color:#fff;font:600 13px Montserrat,sans-serif}
+.soonw{display:flex;flex-direction:column;height:100%;background:var(--card);border:1.5px solid var(--line);border-radius:16px;overflow:hidden}.soonw .go{background:#ddd!important;color:#555!important}
+.aipill{position:absolute;right:8px;top:8px;font:700 10px Montserrat,sans-serif;padding:3px 8px;border-radius:99px;background:rgba(27,20,22,.75);color:#fff}
+.badge.similar{background:#fff;color:#1b1416;border:1.5px solid #1b1416}
+.grid .tx{padding:10px 12px 12px;display:flex;flex-direction:column;flex:1}
+.grid li{display:flex;flex-direction:column;gap:6px}
+.also{background:light-dark(#fff7d6,#2b2614);border:1.5px dashed #e0b800;border-radius:12px;padding:8px;font-size:12px}
+.also>span{display:block;font:800 11px Montserrat,sans-serif;margin-bottom:6px}
+.also a{display:grid;grid-template-columns:34px minmax(0,1fr);grid-template-rows:auto auto;column-gap:8px;align-items:center;text-decoration:none;padding:4px 0;border:0;background:none;height:auto}
+.also a:hover{transform:none}
+.also img{grid-row:span 2;width:34px;height:48px;object-fit:cover;border-radius:6px}
+.also b{font-size:12.5px;line-height:1.2}.also small{color:var(--mute);font-size:11.5px}
+.grid .k{font:800 11px Montserrat,sans-serif;color:var(--red);text-transform:uppercase}
+.grid .n{font-weight:600;font-size:15px;line-height:1.3;margin:2px 0 10px;flex:1}
+.grid .go{align-self:flex-start;background:var(--ink);color:var(--bg);font:700 13px Inter,sans-serif;padding:7px 12px;border-radius:99px}
+.sim{font-size:13px;color:var(--mute);margin:12px 0 0}
+.allend{margin-top:16px;background:var(--red);color:#fff;border-color:var(--red)}
+.follow{margin-top:30px;padding:18px;border-radius:18px;background:var(--red);color:#fff}
+.follow h3{font-size:20px;margin-bottom:10px}
+.follow .socials{margin:0}.follow .socials a{background:#fff;color:#1b1416;border-color:#fff}
+footer{font-size:13px;color:var(--mute);margin:32px 0 0;text-align:center}
+</style>
+<section class="detail" id="detail" hidden></section>
+<footer class="wrap" style="padding-bottom:28px">Rinal's Travel Journey · links open in a new tab</footer>
+
+<script src="looks.js"></script>
+<script>
+{
+const TAGS={yt:"ringlyt-20",ig:"rinalig-20",tt:"rinaltt-20",fb:"rinalig-20"};
+const DEFAULT_TAG="12912littlewo-20";
+const LOOKS=(window.LOOKS||[]).slice();
+const CH=[
+ ["yt","YouTube · Travel","@rinaltraveljourney","https://www.youtube.com/@rinaltraveljourney"],
+ ["yt","YouTube · Faith","@Rinalchristian15","https://www.youtube.com/@Rinalchristian15"],
+ ["ig","Instagram","@reenal_15","https://www.instagram.com/reenal_15/"],
+ ["ig","Instagram · Faith","@rinals_faithjourney","https://www.instagram.com/rinals_faithjourney/"],
+ ["tt","TikTok","@rinal.christian4","https://www.tiktok.com/@rinal.christian4"],
+ ["tt","TikTok · Faith","@rinal.christian","https://www.tiktok.com/@rinal.christian"]];
+const PAGE_URL="https://rinalchristian.github.io/shop/";
+const ICON={yt:'<svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="#c8102e"/><path d="M10 9v6l5-3z" fill="#fff"/></svg>',
+ ig:'<svg viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#c8102e"/></svg>',
+ tt:'<svg viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="2" stroke-linecap="round"><path d="M14 3v11a4 4 0 1 1-4-4"/><path d="M14 3c0 3 2 5 5 5"/></svg>'};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let src="";
+try{src=localStorage.getItem("shopSrc")||""}catch(e){}
+function parseHash(){
+  let h=(location.hash||"").slice(1).toLowerCase(),id="";
+  const m=h.match(/^(yt|ig|tt|fb)(?:-(.+))?$/);
+  if(m){src=m[1];id=m[2]||"";try{localStorage.setItem("shopSrc",src)}catch(e){}}else id=h;
+  return LOOKS.find(l=>l.id===id)?id:"";
+}
+const tag=()=>TAGS[src]||DEFAULT_TAG;
+const link=id=>"#"+(src?src+"-":"")+id;
+const fmt=d=>{const [y,m,day]=d.split("-").map(Number);return new Date(y,m-1,day).toLocaleDateString(undefined,{month:"short",year:"numeric"})};
+const ttl=t=>esc(t).replace(/\*(.+?)\*/g,"<em>$1</em>");
+const plain=t=>String(t).replace(/\*/g,"");
+const city=p=>p.split(",")[0].replace(/^Old /,"").trim();
+const socials=()=>CH.map(([k,n,h,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${ICON[k]}<span class="sn"><b>${esc(h)}</b><small>${esc(n)}</small></span></a>`).join("");
+function shareBar(url,text){const u=encodeURIComponent(url),t=encodeURIComponent(text+" "+url);
+ return `<div class="share"><span class="sl">Share ${url.includes("#")&&!/#(yt|ig|tt|fb)$/.test(url)?"this look":"this page"}</span>
+ <button type="button" class="sb" data-copy="${esc(url)}">${SI.copy}<span>Copy link</span></button>
+ <a class="sb" href="https://wa.me/?text=${t}" target="_blank" rel="noopener">${SI.wa}<span>WhatsApp</span></a>
+ <a class="sb" href="https://www.facebook.com/sharer/sharer.php?u=${u}" target="_blank" rel="noopener">${SI.fb}<span>Facebook</span></a>
+ <a class="sb" href="https://t.me/share/url?url=${u}&text=${encodeURIComponent(text)}" target="_blank" rel="noopener">${SI.tg}<span>Telegram</span></a>
+ <a class="sb" href="https://twitter.com/intent/tweet?text=${t}" target="_blank" rel="noopener">${SI.x}<span>X</span></a>
+ <button type="button" class="sb more-share" hidden>${SI.more}<span>More</span></button></div>`}
+const SI={copy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
+ wa:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9c0 3 3 6 6 6l1.5-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/></svg>',
+ fb:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M13 21v-8h3l.5-3H13V8.5c0-1 .5-1.5 1.5-1.5H16V4.5h-2.5C11 4.5 10 6 10 8v2H8v3h2v8"/></svg>',
+ tg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/><path d="M9 13l12-9"/></svg>',
+ x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4l14 16M19 4L5 20"/></svg>',
+ more:'<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="18" cy="12" r="2"/></svg>'};
+document.addEventListener("click",async e=>{
+ const c=e.target.closest("[data-copy]");
+ if(c){try{await navigator.clipboard.writeText(c.dataset.copy);c.querySelector("span").textContent="Copied!"}catch(err){c.querySelector("span").textContent=c.dataset.copy}setTimeout(()=>{c.querySelector("span").textContent="Copy link"},2500)}
+ const m=e.target.closest(".more-share");
+ if(m){const bar=m.closest(".share");try{await navigator.share({url:bar.querySelector("[data-copy]").dataset.copy,title:document.title})}catch(err){}}
+});
+const canShare=()=>{try{return !!navigator.share}catch(e){return false}};
+const showMore=()=>{if(canShare())document.querySelectorAll(".more-share").forEach(b=>b.hidden=false)};
+document.querySelector("[data-socials]").innerHTML=socials();
+document.getElementById("homeShare").innerHTML=shareBar(PAGE_URL+(src?"#"+src:""),"Shop Rinal's travel looks:");showMore();
+const PAGE=12;let shown=PAGE,place="All";
+function chips(){const cs=["All",...new Set(LOOKS.map(l=>city(l.place)))];const el=document.getElementById("chips");el.hidden=cs.length<3;
+ el.innerHTML=cs.map(c=>`<button data-c="${esc(c)}" aria-pressed="${c===place}">${esc(c)}</button>`).join("")}
+function home(){
+  const q=document.getElementById("q").value.trim().toLowerCase();
+  const rows=LOOKS.filter(l=>(place==="All"||city(l.place)===place)&&(!q||[l.title,l.place,...l.items.map(i=>i.name)].join(" ").toLowerCase().includes(q))).sort((a,b)=>b.date.localeCompare(a.date));
+  document.getElementById("reels").innerHTML=rows.length?rows.slice(0,shown).map(l=>`<a class="reel" href="${link(esc(l.id))}"><img src="${esc(l.thumb||l.photo)}" alt="" loading="lazy"><span class="play">${l.items.length} items</span><div class="cap"><h3>${esc(plain(l.title))}</h3><div class="sub">${esc(city(l.place))} · ${esc(fmt(l.date))}</div></div></a>`).join(""):`<p class="empty">No looks match that search yet.</p>`;
+  const m=document.getElementById("more");m.hidden=rows.length<=shown;m.textContent=`Show more looks (${rows.length-shown})`;
+}
+function also(l,i){
+  const key=i.asin||i.url;if(!key)return "";
+  const o=LOOKS.filter(x=>x.id!==l.id&&x.items.some(j=>(j.asin||j.url)===key));
+  return o.length?`<div class="also"><span>Rinal also wore this in</span>${o.map(x=>`<a href="${link(esc(x.id))}"><img src="${esc(x.thumb||x.photo)}" alt="" loading="lazy"><b>${esc(plain(x.title))}</b><small>${esc(x.place)}</small></a>`).join("")}</div>`:"";
+}
+
+let LB=[],LBi=0;
+function lbShow(){const b=document.getElementById("lb");b.querySelector("img").src=LB[LBi]+".webp";b.querySelector(".ct").textContent=(LBi+1)+" / "+LB.length;b.querySelector(".pv").hidden=b.querySelector(".nx").hidden=LB.length<2;b.hidden=false}
+function lbOpen(i){LB=window._gal||[];if(!LB.length)return;LBi=i;lbShow()}
+function lbStep(d){LBi=(LBi+d+LB.length)%LB.length;lbShow()}
+function lbClose(){document.getElementById("lb").hidden=true}
+document.addEventListener("keydown",e=>{const b=document.getElementById("lb");if(!b||b.hidden)return;if(e.key==="Escape")lbClose();if(e.key==="ArrowRight")lbStep(1);if(e.key==="ArrowLeft")lbStep(-1)});
+function photoStrip(l){const p=l.photos||[];window._gal=p;if(!p.length)return "";
+ return `<div class="galt">More photos of this look · tap to enlarge</div><div class="gal">${p.map((s,i)=>`<button onclick="lbOpen(${i})" aria-label="Enlarge photo ${i+1}"><img src="${esc(s)}-t.webp" alt="Rinal wearing this look, photo ${i+1}" loading="lazy"></button>`).join("")}</div>`}
+function detail(l){
+  const w=[["yt","Watch on YouTube",l.youtube],["ig","Watch on Instagram",l.instagram],["tt","Watch on TikTok",l.tiktok]].filter(x=>x[2]);
+  const ex=l.items.some(i=>i.match==="exact"),si=l.items.some(i=>i.match!=="exact");
+  const href=i=>i.url?esc(i.url):"https://www.amazon.com/dp/"+encodeURIComponent(i.asin)+"?tag="+tag();
+  document.getElementById("detail").innerHTML=`
+   <a class="back" href="${src?"#"+src:"#"}">← All looks</a>
+   <nav class="socials" aria-label="Rinal's channels">${socials()}</nav>
+   <div class="dhead"><img src="${esc(l.photo)}" alt="Rinal wearing this look" ${(l.photos||[]).length?'class="zoom" onclick="lbOpen(0)"':""}><div><div class="meta">${esc(l.place)} · ${esc(fmt(l.date))}</div><h2>${ttl(l.title)}</h2>
+     ${w.length?`<div class="watch">${w.map(([k,n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg>${esc(n)}</a>`).join("")}</div>`:""}</div></div>
+   ${photoStrip(l)}
+   ${shareBar(PAGE_URL+link(l.id),"Shop this look from Rinal: "+plain(l.title)+" —")}
+   <div class="legend">${ex?'<span><b class="badge exact" style="position:static">Exact item</b> the same piece she wore</span>':""}${si?'<span><b class="badge similar" style="position:static">Similar style</b> a close look-alike</span>':""}</div>
+   <ul class="grid">${l.items.map(i=>`<li>${i.soon?'<div class="soonw">':`<a href="${href(i)}" target="_blank" rel="sponsored nofollow noopener">`}<div class="ph">${i.img?`<img src="${esc(i.img)}" alt="${esc(i.name)}${i.ai?" (AI illustration)":" as worn by Rinal"}" loading="lazy">`:`<div class="noimg">${esc(i.kind)}</div>`}${i.ai?'<span class="aipill">AI image</span>':""}<span class="badge ${i.match==="exact"?"exact":"similar"}">${i.match==="exact"?"Exact item":"Similar style"}</span></div><div class="tx"><div class="k">${esc(i.kind)}</div><div class="n">${esc(i.name)}</div><span class="go">${i.soon?"Link coming soon":"Shop on Amazon"}</span></div>${i.soon?"</div>":"</a>"}${also(l,i)}</li>`).join("")}</ul>
+   <p class="sim">Photos show Rinal's own outfit. As an Amazon Associate I earn from qualifying purchases (#ad).</p>
+   <a class="back allend" href="${src?"#"+src:"#"}">← See all looks</a>
+   <div class="follow"><h3>Follow for more looks</h3><nav class="socials">${socials()}</nav></div>`;showMore();
+}
+function route(){
+  const id=parseHash(),l=LOOKS.find(x=>x.id===id);
+  document.getElementById("home").hidden=!!l;document.getElementById("hero").hidden=!!l;document.getElementById("detail").hidden=!l;
+  if(l){detail(l);document.title=plain(l.title)+" · Shop Rinal's Looks";window.scrollTo(0,0)}else{document.title="Shop Rinal's Looks";chips();home()}
+}
+document.getElementById("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;place=b.dataset.c;shown=PAGE;chips();home()});
+document.getElementById("more").addEventListener("click",()=>{shown+=PAGE;home()});
+document.getElementById("q").addEventListener("input",()=>{shown=PAGE;home()});
+window.addEventListener("hashchange",route);
+route();
+}
+</script>
+<div class="lb" id="lb" hidden onclick="if(event.target===this)lbClose()"><img alt="Enlarged photo of Rinal's look"><button class="x" onclick="lbClose()" aria-label="Close">×</button><button class="pv" onclick="lbStep(-1)" aria-label="Previous">‹</button><button class="nx" onclick="lbStep(1)" aria-label="Next">›</button><div class="ct"></div></div>
+</body>
+</html>
