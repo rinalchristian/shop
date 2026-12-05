@@ -99,7 +99,7 @@ a{color:inherit}img{display:block;max-width:100%}
   <div id="homeShare"></div>
   <div class="tools"><label for="q" style="position:absolute;left:-9999px">Search looks</label><input id="q" type="search" placeholder="Search a city, outfit or item"></div>
   <div class="chips" id="chips" role="group" aria-label="Filter by place"></div>
-  <p class="note">As an Amazon Associate I earn from qualifying purchases. Links are paid links (#ad).</p>
+  <p class="note">As an Amazon Associate and a ShopMy creator, Rinal earns from qualifying purchases made through these links, at no extra cost to you. Links are paid links (#ad).</p>
   <section class="reels" id="reels" aria-live="polite"></section>
   <button class="more" id="more" hidden>Show more looks</button>
 </main>
@@ -139,6 +139,7 @@ a{color:inherit}img{display:block;max-width:100%}
 .lb .x{top:14px;right:14px}.lb .pv{left:12px;top:50%;transform:translateY(-50%)}.lb .nx{right:12px;top:50%;transform:translateY(-50%)}
 .lb .ct{position:absolute;bottom:14px;color:#fff;font:600 13px Montserrat,sans-serif}
 .soonw{display:flex;flex-direction:column;height:100%;background:var(--card);border:1.5px solid var(--line);border-radius:16px;overflow:hidden}.soonw .go{background:#ddd!important;color:#555!important}
+#more[hidden]{display:none!important}
 .aipill{position:absolute;right:8px;top:8px;font:700 10px Montserrat,sans-serif;padding:3px 8px;border-radius:99px;background:rgba(27,20,22,.75);color:#fff}
 .badge.similar{background:#fff;color:#1b1416;border:1.5px solid #1b1416}
 .grid .tx{padding:10px 12px 12px;display:flex;flex-direction:column;flex:1}
@@ -254,8 +255,8 @@ function detail(l){
    ${photoStrip(l)}
    ${shareBar(PAGE_URL+link(l.id),"Shop this look from Rinal: "+plain(l.title)+" —")}
    <div class="legend">${ex?'<span><b class="badge exact" style="position:static">Exact item</b> the same piece she wore</span>':""}${si?'<span><b class="badge similar" style="position:static">Similar style</b> a close look-alike</span>':""}</div>
-   <ul class="grid">${l.items.map(i=>`<li>${i.soon?'<div class="soonw">':`<a href="${href(i)}" target="_blank" rel="sponsored nofollow noopener">`}<div class="ph">${i.img?`<img src="${esc(i.img)}" alt="${esc(i.name)}${i.ai?" (AI illustration)":" as worn by Rinal"}" loading="lazy">`:`<div class="noimg">${esc(i.kind)}</div>`}${i.ai?'<span class="aipill">AI image</span>':""}<span class="badge ${i.match==="exact"?"exact":"similar"}">${i.match==="exact"?"Exact item":"Similar style"}</span></div><div class="tx"><div class="k">${esc(i.kind)}</div><div class="n">${esc(i.name)}</div><span class="go">${i.soon?"Link coming soon":"Shop on Amazon"}</span></div>${i.soon?"</div>":"</a>"}${also(l,i)}</li>`).join("")}</ul>
-   <p class="sim">Photos show Rinal's own outfit. As an Amazon Associate I earn from qualifying purchases (#ad).</p>
+   <ul class="grid">${l.items.map(i=>`<li>${i.soon?'<div class="soonw">':`<a href="${href(i)}" target="_blank" rel="sponsored nofollow noopener">`}<div class="ph">${i.img?`<img src="${esc(i.img)}" alt="${esc(i.name)}${i.ai?" (AI illustration)":" as worn by Rinal"}" loading="lazy">`:`<div class="noimg">${esc(i.kind)}</div>`}${i.ai?'<span class="aipill">AI image</span>':""}<span class="badge ${i.match==="exact"?"exact":"similar"}">${i.match==="exact"?"Exact item":"Similar style"}</span></div><div class="tx"><div class="k">${esc(i.kind)}</div><div class="n">${esc(i.name)}</div><span class="go">${i.soon?"Link coming soon":"Shop at "+esc(i.store||"Amazon")}</span></div>${i.soon?"</div>":"</a>"}${also(l,i)}</li>`).join("")}</ul>
+   <p class="sim">Photos show Rinal's own outfit. As an Amazon Associate and a ShopMy creator, Rinal earns from qualifying purchases (#ad).</p>
    <a class="back allend" href="${src?"#"+src:"#"}">← See all looks</a>
    <div class="follow"><h3>Follow for more looks</h3><nav class="socials">${socials()}</nav></div>`;showMore();
 }
