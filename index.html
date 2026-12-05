@@ -251,7 +251,6 @@ function detail(l){
   const href=i=>i.url?esc(i.url):"https://www.amazon.com/dp/"+encodeURIComponent(i.asin)+"?tag="+tag();
   document.getElementById("detail").innerHTML=`
    <a class="back" href="${src?"#"+src:"#"}">← All looks</a>
-   <nav class="socials" aria-label="Rinal's channels">${socials()}</nav>
    <div class="dhead"><img src="${esc(l.photo)}" alt="Rinal wearing this look" ${(l.photos||[]).length?'class="zoom" onclick="lbOpen(0)"':""}><div><div class="meta">${esc(l.place)} · ${esc(fmt(l.date))}</div><h2>${ttl(l.title)}</h2>
      ${w.length?`<div class="watch">${w.map(([k,n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg>${esc(n)}</a>`).join("")}</div>`:""}</div></div>
    ${photoStrip(l)}
