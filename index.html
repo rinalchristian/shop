@@ -21,10 +21,18 @@ a{color:inherit}img{display:block;max-width:100%}
 :focus-visible{outline:3px solid var(--yel);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
+gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied'});
+try{if(localStorage.getItem('rc_consent')==='yes')gtag('consent','update',{analytics_storage:'granted'})}catch(e){}
+gtag('js',new Date());
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NRS9G7Z2"></script>
 </head>
 <body>
-<div class="uc" role="note"><b>🚧 This page is still being built.</b> Some links or product matches may not be right yet. Please check the item before you buy. Thank you for your patience!</div>
-<style>.uc{background:#fff4cc;color:#4a3b00;border-bottom:2px solid #f0c400;padding:10px 16px;font:500 14px/1.4 system-ui,sans-serif;text-align:center}</style>
+<div class="uc" role="note"><b>✨ New looks are added here as I post more content.</b> Please check each item before you buy.<br><span class="uc2"><b>About the products:</b> Most items are <i>similar-style</i> suggestions, not the exact pieces I wore. Many of my outfits are older or from small shops and are no longer sold or not available online, so some suggestions (marked <span class="loose">Loose match</span>) are only the closest thing we could find and may look quite different.</span></div>
+<style>.uc2{display:block;margin-top:6px;font-weight:400;font-size:13px}.loose{display:inline-block;background:#fde2e1;color:#8a1c1c;border-radius:9px;padding:0 7px;font-size:11px;font-weight:600}.uc{background:#fff4cc;color:#4a3b00;border-bottom:2px solid #f0c400;padding:10px 16px;font:500 14px/1.4 system-ui,sans-serif;text-align:center}</style>
 
 <style>
 .paper{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.13;color:var(--doodle)}
@@ -256,7 +264,7 @@ function detail(l){
    ${photoStrip(l)}
    ${shareBar(PAGE_URL+link(l.id),"Shop this look from Rinal: "+plain(l.title)+" —")}
    <div class="legend">${ex?'<span><b class="badge exact" style="position:static">Exact item</b> the same piece she wore</span>':""}${si?'<span><b class="badge similar" style="position:static">Similar style</b> a close look-alike</span>':""}</div>
-   <ul class="grid">${l.items.map(i=>`<li>${i.soon?'<div class="soonw">':`<a href="${href(i)}" target="_blank" rel="sponsored nofollow noopener">`}<div class="ph">${i.img?`<img src="${esc(i.img)}" alt="${esc(i.name)}${i.ai?" (AI illustration)":" as worn by Rinal"}" loading="lazy">`:`<div class="noimg">${esc(i.kind)}</div>`}${i.ai?'<span class="aipill">AI image</span>':""}<span class="badge ${i.match==="exact"?"exact":"similar"}">${i.match==="exact"?"Exact item":"Similar style"}</span></div><div class="tx"><div class="k">${esc(i.kind)}</div><div class="n">${esc(i.name)}</div><span class="go">${i.soon?"Link coming soon":"Shop at "+esc(i.store||"Amazon")}</span></div>${i.soon?"</div>":"</a>"}${also(l,i)}</li>`).join("")}</ul>
+   <ul class="grid">${l.items.map(i=>`<li>${i.soon?'<div class="soonw">':`<a href="${href(i)}" target="_blank" rel="sponsored nofollow noopener">`}<div class="ph">${i.img?`<img src="${esc(i.img)}" alt="${esc(i.name)}${i.ai?" (AI illustration)":""}" loading="lazy">`:`<div class="noimg">${esc(i.kind)}</div>`}${i.ai?'<span class="aipill">AI image</span>':""}<span class="badge ${i.match==="exact"?"exact":"similar"}">${i.match==="exact"?"Exact item":"Similar style"}</span>${i.far?'<span class="badge loose" style="bottom:auto;top:8px">Loose match</span>':""}</div><div class="tx"><div class="k">${esc(i.kind)}</div><div class="n">${esc(i.name)}</div><span class="go">${i.soon?"Link coming soon":"Shop at "+esc(i.store||"Amazon")}</span></div>${i.soon?"</div>":"</a>"}${also(l,i)}</li>`).join("")}</ul>
    <p class="sim">Photos show Rinal's own outfit. As an Amazon Associate and a ShopMy creator, Rinal earns from qualifying purchases (#ad).</p>
    <a class="back allend" href="${src?"#"+src:"#"}">← See all looks</a>
    <div class="follow"><h3>Follow for more looks</h3><nav class="socials">${socials()}</nav></div>`;showMore();
@@ -274,5 +282,25 @@ route();
 }
 </script>
 <div class="lb" id="lb" hidden onclick="if(event.target===this)lbClose()"><img alt="Enlarged photo of Rinal's look"><button class="x" onclick="lbClose()" aria-label="Close">×</button><button class="pv" onclick="lbStep(-1)" aria-label="Previous">‹</button><button class="nx" onclick="lbStep(1)" aria-label="Next">›</button><div class="ct"></div></div>
+<div id="ck" style="display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;background:#1b1416;color:#fff;padding:12px 14px;border-radius:12px;font:14px/1.4 system-ui,sans-serif;box-shadow:0 6px 24px #0004">We use simple analytics to see which looks you like. <button id="ckY" style="margin-left:8px;border:0;border-radius:99px;padding:6px 12px;font-weight:700">OK</button> <button id="ckN" style="border:1px solid #fff6;background:none;color:#fff;border-radius:99px;padding:6px 12px">No thanks</button></div>
+<script>
+(function(){
+ var eu=/^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira))/.test((Intl.DateTimeFormat().resolvedOptions().timeZone||''));
+ var k=null;try{k=localStorage.getItem('rc_consent')}catch(e){}
+ var b=document.getElementById('ck');
+ if(eu&&!k){b.style.display='block'}
+ function set(v){try{localStorage.setItem('rc_consent',v)}catch(e){};if(v==='yes')gtag('consent','update',{analytics_storage:'granted'});b.style.display='none'}
+ document.getElementById('ckY').onclick=function(){set('yes')};document.getElementById('ckN').onclick=function(){set('no')};
+ document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href;
+  var look=(location.hash||'').replace(/^#(ig-)?/,'')||'home';
+  var type=/go\.shopmy\.us|amazon\.com/.test(h)?'product':/instagram|tiktok|youtu/.test(h)?'social':'other';
+  if(type==='other')return;
+  var card=a.closest('[class]');var name=(a.closest('article,li,.item,.card')||card||a).innerText.split('\n').filter(Boolean).slice(0,3).join(' | ').slice(0,100);
+  window.dataLayer.push({event:'shop_click',link_type:type,look_id:look,item_text:name,link_url:h,store:(a.innerText||'').replace(/^Shop at /,'').trim().slice(0,40)});
+ },true);
+ window.addEventListener('hashchange',function(){window.dataLayer.push({event:'look_view',look_id:(location.hash||'').replace(/^#(ig-)?/,'')||'home',page_path:location.pathname+location.hash})});
+})();
+</script>
 </body>
 </html>
