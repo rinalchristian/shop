@@ -193,6 +193,8 @@ const ICON={yt:'<svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let src="";
 try{src=localStorage.getItem("shopSrc")||""}catch(e){}
+// Short links from captions use "?look-id" (a "#" would become a hashtag on Instagram/TikTok).
+(function(){const q=(location.search||"").slice(1).split("&")[0].replace(/^(l|look)=/,"");if(q&&!location.hash&&/^[a-z0-9-]+$/i.test(q))history.replaceState(null,"",location.pathname+"#"+q)})();
 function parseHash(){
   let h=(location.hash||"").slice(1).toLowerCase(),id="";
   const m=h.match(/^(yt|ig|tt|fb)(?:-(.+))?$/);
