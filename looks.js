@@ -3,7 +3,7 @@ window.LOOKS=[
  {id:"christmas-couple-piggyback",date:"2026-12-07",place:"At home",photo:"img/look-dec7.webp",photos:[],
   title:"Forever and *ever*",youtube:"",instagram:"https://www.instagram.com/reel/DgqqP5vR0SD/",tiktok:"https://www.tiktok.com/@rinal.christian4/video/7717067022143655199",
   items:[
-    {kind:"Pajamas",name:"Black Santa & Christmas Tree Print Pajama Set",asin:"B0HJCPYHN7",store:"Amazon",img:"img/p/b17-p-117957216.webp",match:"similar",ai:true}
+    {kind:"Pajamas",name:"Black Santa Christmas print pajama set",url:"https://a.co/d/0jb8ZWFF",store:"Amazon",img:"img/p/b17-p-117957216.webp",match:"similar",ai:true}
   ]},
  {id:"floral-sweetheart-dress",date:"2026-11-30",place:"",photo:"img/look-nov30.webp",photos:[],
   title:"So *grateful*",youtube:"",instagram:"https://www.instagram.com/reel/DgY2010R4JD/",tiktok:"",
