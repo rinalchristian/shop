@@ -244,6 +244,7 @@ window.LOOKS=[
  {id:"switzerland-houndstooth-blazer",date:"2025-09-15",place:"Switzerland",photo:"img/look-switzerland-houndstooth-blazer.webp",photos:["img/g/switzerland-houndstooth-blazer-1","img/g/switzerland-houndstooth-blazer-2"],
   title:"From *Switzerland*, with love",youtube:"",instagram:"https://www.instagram.com/p/DOn9uC0EdG5/",tiktok:"",batch:3,
   items:[
+   {kind:"Set",name:"Jacket and Skirt Suit Set",url:"https://go.shopmy.us/p-117940453",store:"TJ Maxx",img:"img/p/b17-p-117940453.webp",match:"similar"},
    {kind:"Shoes",name:"Remi High Stiletto Pump, black",url:"https://go.shopmy.us/p-117951538",store:"Arezzo",img:"img/p/b17-p-117951538.webp",match:"similar"}]},
  {id:"epic-universe-eyelet-top",date:"2025-09-08",place:"Epic Universe, Orlando",photo:"img/look-epic-universe-eyelet-top.webp",photos:["img/g/epic-universe-eyelet-top-1","img/g/epic-universe-eyelet-top-2","img/g/epic-universe-eyelet-top-3"],
   title:"Finally at *Epic Universe*",youtube:"",instagram:"https://www.instagram.com/p/DOUmOJsETKr/",tiktok:"",batch:4,
@@ -300,11 +301,12 @@ window.LOOKS=[
  {id:"white-strapless-mini",date:"2025-08-07",place:"Night out",photo:"img/look-white-strapless-mini.webp",photos:["img/g/white-strapless-mini-1","img/g/white-strapless-mini-2","img/g/white-strapless-mini-3"],
   title:"White dress *night*",youtube:"",instagram:"https://www.instagram.com/p/DNDxWBDMsqY/",tiktok:"",batch:4,
   items:[
-   {kind:"Dress",name:"Off-White Strapless Mini Dress",url:"https://go.shopmy.us/p-117169089",store:"Dress To",img:"img/p/b14-p-117169089.webp",match:"similar"}
-  ]},
+   {kind:"Dress",name:"Off-White Strapless Mini Dress",url:"https://go.shopmy.us/p-117169089",store:"Dress To",img:"img/p/b14-p-117169089.webp",match:"similar"},
+   {kind:"Bag",name:"Small Kira Shoulder Bag",url:"https://go.shopmy.us/p-117170186",store:"Tory Burch",img:"img/p/b14-p-117170186.webp",match:"similar"},{kind:"Shoes",name:"Ena Block Heel Sandals",url:"https://go.shopmy.us/p-117940571",store:"TJ Maxx",img:"img/p/b17-p-117940571.webp",match:"similar"}]},
  {id:"cozumel-floral-set",date:"2025-07-19",place:"Cozumel, Mexico",photo:"img/look-cozumel-floral-set.webp",photos:["img/g/cozumel-floral-set-1","img/g/cozumel-floral-set-2","img/g/cozumel-floral-set-3"],
   title:"Blooming in *Cozumel*",youtube:"",instagram:"https://www.instagram.com/p/DMSkOKrsW9n/",tiktok:"",batch:4,
   items:[
+   {kind:"Top",name:"Floral Satin Lace Tube Top",url:"https://go.shopmy.us/p-117952350",store:"Express",img:"img/p/b17-p-117952350.webp",match:"similar"},
    {kind:"Skirt",name:"Richa Sharma Floral Midi Skirt",url:"https://go.shopmy.us/p-116381847",store:"Wolf & Badger",img:"img/p/b13-p-116285308.webp",match:"similar"},
    {kind:"Hat",name:"Wide-Brim Straw Fedora Hat",url:"https://go.shopmy.us/p-116279140",store:"Madewell",img:"img/p/b10-fedora__fedora.webp",match:"similar"},
    {kind:"Necklace",name:"Stella & Dot silver statement necklace",url:"https://go.shopmy.us/p-116245508",store:"Stella & Dot",img:"img/p/b4-p-neck.webp",match:"similar"},
@@ -333,6 +335,7 @@ window.LOOKS=[
  {id:"picnic-pink-skirt",date:"2025-05-12",place:"Park picnic",photo:"img/look-picnic-pink-skirt.webp",photos:["img/g/picnic-pink-skirt-1","img/g/picnic-pink-skirt-2","img/g/picnic-pink-skirt-3"],
   title:"Picnic *day*",youtube:"",instagram:"https://www.instagram.com/p/DJjxaJeuYiV/",tiktok:"",batch:5,
   items:[
+   {kind:"Top",name:"V-Neck Linen T-Shirt, light brown",url:"https://go.shopmy.us/p-117953192",store:"Mango",img:"img/p/b17-p-117953192.webp",match:"similar"},
    {kind:"Skirt",name:"Betrothed Pink Mini Skirt",url:"https://go.shopmy.us/p-117163456",store:"Shop The Sample",img:"img/p/b14-p-117163456.webp",match:"similar"}]},
  {id:"snow-day-puffer",date:"2025-02-15",place:"Snow day",photo:"img/look-snow-day-puffer.webp",photos:["img/g/snow-day-puffer-1","img/g/snow-day-puffer-2","img/g/snow-day-puffer-3"],
   title:"*Snow* day vibes",youtube:"",instagram:"https://www.instagram.com/p/DGG9npLpLD3/",tiktok:"",batch:5,
@@ -363,6 +366,7 @@ window.LOOKS=[
   title:"*St. Thomas* views",youtube:"",instagram:"https://www.instagram.com/p/DDOHR4rsvgi/",tiktok:"",batch:5,
   items:[
    {kind:"Top",name:"Under Armour seamless khaki tank",url:"https://go.shopmy.us/p-116247744",store:"Zappos",img:"img/p/b5-p-st_tank2.webp",match:"similar"},
+   {kind:"Hat",name:"Wide-Brimmed Straw Sunhat",url:"https://go.shopmy.us/p-117941061",store:"Madewell",img:"img/p/b17-p-117941061.webp",match:"similar"},
    {kind:"Shades",name:"INDY Aura black sunglasses",url:"https://go.shopmy.us/p-116242891",store:"INDY Sunglasses",img:"img/p/p-ws-sun.webp",match:"similar"},{kind:"Skirt",name:"Romy Midi Skirt in Green Print",url:"https://go.shopmy.us/p-117166742",store:"Wolf & Badger",img:"img/p/b14-p-117166742.webp",match:"similar"}]},
  {id:"christmas-lights-black-coat",date:"2024-12-02",place:"Christmas lights",photo:"img/look-christmas-lights-black-coat.webp",photos:["img/g/christmas-lights-black-coat-1","img/g/christmas-lights-black-coat-2","img/g/christmas-lights-black-coat-3"],
   title:"All I want for *Christmas*",youtube:"",instagram:"https://www.instagram.com/p/DDE6TEVOG70/",tiktok:"",batch:5,
@@ -405,8 +409,8 @@ window.LOOKS=[
  {id:"zermatt-flare-jeans",date:"2024-10-14",place:"Zermatt, Switzerland",photo:"img/look-zermatt-flare-jeans.webp",photos:["img/g/zermatt-flare-jeans-1","img/g/zermatt-flare-jeans-2","img/g/zermatt-flare-jeans-3"],
   title:"Switzerland has my *heart*",youtube:"",instagram:"https://www.instagram.com/p/DBG83-bpFb5/",tiktok:"",batch:6,
   items:[
-   {kind:"Top",name:"Body Contour Mock Neck Cutout Tank Top",url:"https://go.shopmy.us/p-117719589",store:"Express",img:"img/p/b16-p-117719589.webp",match:"similar",ai:true}
-  ]},
+   {kind:"Top",name:"Body Contour Mock Neck Cutout Tank Top",url:"https://go.shopmy.us/p-117719589",store:"Express",img:"img/p/b16-p-117719589.webp",match:"similar",ai:true},
+   {kind:"Jeans",name:"Light Wash Ripped Cropped Flare Jeans",url:"https://go.shopmy.us/p-117941328",store:"Express",img:"img/p/b17-p-117941328.webp",match:"similar"},{kind:"Shoes",name:"Speedcat Go Black Sneakers",url:"https://go.shopmy.us/p-117169641",store:"Puma",img:"img/p/b14-p-117169641.webp",match:"similar"}]},
  {id:"santorini-white-mini",date:"2024-10-08",place:"Santorini, Greece",photo:"img/look-santorini-white-mini.webp",photos:["img/g/santorini-white-mini-1","img/g/santorini-white-mini-2","img/g/santorini-white-mini-3"],
   title:"Swipe, swipe, *Santorini*",youtube:"",instagram:"https://www.instagram.com/p/DA3SgaIJ__d/",tiktok:"",batch:6,
   items:[
@@ -450,6 +454,7 @@ window.LOOKS=[
   title:"*Lake Como* days",youtube:"",instagram:"https://www.instagram.com/p/DAWL6PrskqA/",tiktok:"",batch:6,
   items:[
    {kind:"Dress",name:"Sol Bloom Floral Print Mini Dress, yellow/blue",url:"https://go.shopmy.us/p-117953291",store:"VICI",img:"img/p/b17-p-117953291.webp",match:"similar"},
+   {kind:"Jacket",name:"Denim Chore Coat",url:"https://go.shopmy.us/p-117945383",store:"Madewell",img:"img/p/b17-p-117945383.webp",match:"similar"},
    {kind:"Shades",name:"INDY Aura black sunglasses",url:"https://go.shopmy.us/p-116242891",store:"INDY Sunglasses",img:"img/p/p-ws-sun.webp",match:"similar"}]},
  {id:"milan-duomo-pink-floral",date:"2024-09-21",place:"Duomo di Milano, Italy",photo:"img/look-milan-duomo-pink-floral.webp",photos:["img/g/milan-duomo-pink-floral-1","img/g/milan-duomo-pink-floral-2","img/g/milan-duomo-pink-floral-3"],
   title:"Top of the *Duomo*",youtube:"",instagram:"https://www.instagram.com/p/DAMMRGrs_y4/",tiktok:"",batch:6,
@@ -489,6 +494,7 @@ window.LOOKS=[
  {id:"oslo-pink-jacket",date:"2024-09-08",place:"Oslo, Norway",photo:"img/look-oslo-pink-jacket.webp",photos:["img/g/oslo-pink-jacket-1","img/g/oslo-pink-jacket-2","img/g/oslo-pink-jacket-3"],
   title:"Hello from *Oslo*",youtube:"",instagram:"https://www.instagram.com/p/C_qMl-OMnhK/",tiktok:"",batch:7,
   items:[
+   {kind:"Jacket",name:"Denim Chore Coat",url:"https://go.shopmy.us/p-117945383",store:"Madewell",img:"img/p/b17-p-117945383.webp",match:"similar"},
    {kind:"Jeans",name:"Ultra High-Rise Wide-Leg Jeans",url:"https://go.shopmy.us/p-117938073",store:"Hollister",img:"img/p/b17-p-117938073.webp",match:"similar"},
    {kind:"Shades",name:"White Cat Eye Sunglasses",url:"https://go.shopmy.us/p-117942315",store:"MissA",img:"img/p/b17-p-117942315.webp",match:"similar"}]},
  {id:"chichen-itza-green-top",date:"2024-07-12",place:"Chichen Itza, Mexico",photo:"img/look-chichen-itza-green-top.webp",photos:["img/g/chichen-itza-green-top-1","img/g/chichen-itza-green-top-2","img/g/chichen-itza-green-top-3"],
@@ -501,6 +507,10 @@ window.LOOKS=[
   items:[
    {kind:"Dress",name:"Lulus Jalena pink ruffled bodycon mini dress",url:"https://go.shopmy.us/p-116251034",store:"Lulus",img:"img/p/b7-p-cn_dress.webp",match:"similar"},
    {kind:"Shades",name:"INDY Aura black sunglasses",url:"https://go.shopmy.us/p-116242891",store:"INDY Sunglasses",img:"img/p/p-ws-sun.webp",match:"similar"}]},
+ {id:"denim-mini-dress",date:"2024-06-16",place:"Flower show",photo:"img/look-denim-mini-dress.webp",photos:["img/g/denim-mini-dress-1","img/g/denim-mini-dress-2","img/g/denim-mini-dress-3"],
+  title:"You're my *espresso*",youtube:"",instagram:"https://www.instagram.com/p/C8QwaRoMvxP/",tiktok:"",batch:7,
+  items:[
+   {kind:"Dress",name:"Edie Short Sleeve Mini Dress",url:"https://go.shopmy.us/p-117942894",store:"TJ Maxx",img:"img/p/b17-p-117942894.webp",match:"similar"}]},
  {id:"tulip-field-navy-dress",date:"2024-05-11",place:"Tulip farm, Connecticut",photo:"img/look-tulip-field-navy-dress.webp",photos:["img/g/tulip-field-navy-dress-1","img/g/tulip-field-navy-dress-2","img/g/tulip-field-navy-dress-3"],
   title:"*Too-lips*",youtube:"",instagram:"https://www.instagram.com/p/C62LDX3MYLt/",tiktok:"",batch:7,
   items:[
@@ -512,6 +522,7 @@ window.LOOKS=[
  {id:"plaid-shacket-day",date:"2024-04-22",place:"Boston waterfront",photo:"img/look-plaid-shacket-day.webp",photos:["img/g/plaid-shacket-day-1","img/g/plaid-shacket-day-2","img/g/plaid-shacket-day-3"],
   title:"*Plaid* days",youtube:"",instagram:"https://www.instagram.com/p/C6EI4wLL5yw/",tiktok:"",batch:7,
   items:[
+   {kind:"Shacket",name:"Plaid Shirt-Jacket",url:"https://go.shopmy.us/p-117944770",store:"Madewell",img:"img/p/b17-p-117944770.webp",match:"similar"},
    {kind:"Jeans",name:"Ultra High-Rise Wide-Leg Jeans",url:"https://go.shopmy.us/p-117938073",store:"Hollister",img:"img/p/b17-p-117938073.webp",match:"similar"}]},
  {id:"black-crop-wide-jeans",date:"2024-04-08",place:"By the water",photo:"img/look-black-crop-wide-jeans.webp",photos:["img/g/black-crop-wide-jeans-1","img/g/black-crop-wide-jeans-2"],
   title:"Sunny *spring* day",youtube:"",instagram:"https://www.instagram.com/p/C5es41psb9l/",tiktok:"",batch:7,
