@@ -29,9 +29,10 @@ try{if(localStorage.getItem('rc_consent')==='yes')gtag('consent','update',{analy
 gtag('js',new Date());
 </script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NRS9G7Z2"></script>
+
 </head>
 <body>
-<div class="uc" role="note"><b>✨ New looks are added here as I post more content.</b> Please check each item before you buy.<br><span class="uc2"><b>About the products:</b> Most items are <i>similar-style</i> suggestions, not the exact pieces I wore. Many of my outfits are older or from small shops and are no longer sold or not available online, so some suggestions (marked <span class="loose">Loose match</span>) are only the closest thing we could find and may look quite different.</span></div>
+<div class="uc" role="note"><b>✨ New looks are added here as I post more content.</b> Please check each item before you buy.<br><span class="uc2"><b>About the products:</b> Many of my outfits are older or from small shops and aren't sold anymore. When the exact piece isn't available, I share a <i>Similar style</i> or <span class="loose">Loose match</span> pick. These are my personal curated picks for you, so even if it isn't the perfect match, you'll still look your best, my bestie! 💕</span></div>
 <style>.uc2{display:block;margin-top:6px;font-weight:400;font-size:13px}.loose{display:inline-block;background:#fde2e1;color:#8a1c1c;border-radius:9px;padding:0 7px;font-size:11px;font-weight:600}.uc{background:#fff4cc;color:#4a3b00;border-bottom:2px solid #f0c400;padding:10px 16px;font:500 14px/1.4 system-ui,sans-serif;text-align:center}</style>
 
 <style>
@@ -105,12 +106,14 @@ gtag('js',new Date());
 .empty{color:var(--mute);text-align:center;padding:28px 0}
 </style>
 <main class="wrap" id="home">
+  <a class="xbtn" href="#christmas" id="xbtn"><span class="xg" id="xg"></span><span class="xt"><b>🎄 Christmas &amp; New Year's looks</b><small>Every festive outfit from my reels. 🎁 Order early so it arrives before your events!</small><span class="xgo">Shop the looks →</span></span></a>
   <nav class="socials" aria-label="Rinal's channels" data-socials></nav>
   <div id="homeShare"></div>
   <div class="tools"><label for="q" style="position:absolute;left:-9999px">Search looks</label><input id="q" type="search" placeholder="Search a city, outfit or item"></div>
   <div class="chips" id="chips" role="group" aria-label="Filter by place"></div>
   <p class="note">As an Amazon Associate and a ShopMy creator, Rinal earns from qualifying purchases made through these links, at no extra cost to you. Links are paid links (#ad).</p>
   <section class="reels" id="reels" aria-live="polite"></section>
+  <a class="morehint" id="morehint" href="#reels" aria-label="Scroll down for all looks">All looks below ↓</a>
   <button class="more" id="more" hidden>Show more looks</button>
 </main>
 
@@ -126,7 +129,7 @@ gtag('js',new Date());
 .watch a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:99px;background:var(--red);color:#fff;text-decoration:none;font:800 14px Montserrat,sans-serif}
 .watch svg{width:16px;height:16px}
 .legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13px;color:var(--mute);margin:22px 0 10px}
-.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.grid{list-style:none;margin:0;padding:0;display:grid;align-items:start;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media(min-width:560px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .grid a{display:flex;flex-direction:column;height:100%;text-decoration:none;background:var(--card);border:1.5px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .15s,border-color .15s}
 .grid a:hover{transform:translateY(-2px);border-color:var(--red)}
@@ -148,6 +151,7 @@ gtag('js',new Date());
 .lb button[hidden]{display:none}
 .lb .x{top:14px;right:14px}.lb .pv{left:12px;top:50%;transform:translateY(-50%)}.lb .nx{right:12px;top:50%;transform:translateY(-50%)}
 .lb .ct{position:absolute;bottom:14px;color:#fff;font:600 13px Montserrat,sans-serif}
+.soonreel{display:inline-block;margin-top:10px;background:#1b1416;color:#fff;font:700 14px Montserrat,sans-serif;padding:9px 14px;border-radius:99px}
 .soonw{display:flex;flex-direction:column;height:100%;background:var(--card);border:1.5px solid var(--line);border-radius:16px;overflow:hidden}.soonw .go{background:#ddd!important;color:#555!important}
 #more[hidden]{display:none!important}
 .aipill{position:absolute;right:8px;top:8px;font:700 10px Montserrat,sans-serif;padding:3px 8px;border-radius:99px;background:rgba(27,20,22,.75);color:#fff}
@@ -170,6 +174,53 @@ gtag('js',new Date());
 .follow .socials{margin:0}.follow .socials a{background:#fff;color:#1b1416;border-color:#fff}
 footer{font-size:13px;color:var(--mute);margin:32px 0 0;text-align:center}
 </style>
+<style>
+.cur{font-size:13px;margin:-2px 0 12px;padding:8px 12px;border-radius:12px;background:light-dark(#fdeef3,#2a1820);color:light-dark(#7a1f3d,#ffd5e2)}
+.xbtn{display:flex;align-items:center;justify-content:center;gap:8px;margin:14px auto 4px;max-width:720px;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#0f5132,#b3122e);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 8px 20px #b3122e44;letter-spacing:.2px}
+.xbtn{display:flex;align-items:center;gap:14px;padding:12px;text-align:left;border:4px solid #ffd23b;border-radius:20px}
+.xbtn small{display:block;font-weight:600;opacity:.95;margin:6px 0 10px;font-size:14px;line-height:1.35}
+.xbtn b{font-size:21px;line-height:1.15;display:block}
+.xgo{display:inline-block;white-space:nowrap;background:#ffd23b;color:#5a0d1a;border-radius:99px;padding:9px 14px;font-weight:900;font-size:15px}
+.xg{position:relative;flex:0 0 150px;height:220px;border-radius:14px;overflow:hidden;box-shadow:0 8px 20px #0007;border:3px solid #fff}
+.xg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:xf 8s infinite}
+.xg img:nth-child(2){animation-delay:2s}.xg img:nth-child(3){animation-delay:4s}.xg img:nth-child(4){animation-delay:6s}
+.xt{display:block}
+.morehint{position:fixed;right:4px;top:auto;bottom:90px;z-index:40;writing-mode:vertical-rl;background:#b3122e;color:#fff;border:2px solid #ffd23b;border-radius:99px;padding:14px 7px;font:800 13px system-ui,sans-serif;letter-spacing:.5px;box-shadow:0 6px 16px #0005;text-decoration:none;animation:mh 1.6s ease-in-out infinite;transition:opacity .3s}
+.morehint.off{opacity:0;pointer-events:none}
+@keyframes mh{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+@media (prefers-reduced-motion:reduce){.morehint{animation:none}}
+@keyframes xf{0%{opacity:0;transform:scale(1.08)}6%,25%{opacity:1}31%,100%{opacity:0;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.xg img{animation:none}.xg img:first-child{opacity:1}}
+.xmas{position:relative;min-height:100vh;color:#fff;background:radial-gradient(ellipse at top,#1d6b45 0%,#0b3d26 45%,#071f14 100%);padding:0 0 48px;overflow:hidden}
+.xmas .lights{display:flex;justify-content:space-around;padding:6px 4px 0;border-top:3px solid #2b1a10}
+.xmas .lights i{width:12px;height:18px;border-radius:50% 50% 45% 45%;display:block;animation:tw 1.6s infinite alternate}
+.xmas .lights i:nth-child(4n+1){background:#ff3b3b;box-shadow:0 0 12px #ff3b3b}.xmas .lights i:nth-child(4n+2){background:#ffd23b;box-shadow:0 0 12px #ffd23b;animation-delay:.4s}
+.xmas .lights i:nth-child(4n+3){background:#3bff7a;box-shadow:0 0 12px #3bff7a;animation-delay:.8s}.xmas .lights i:nth-child(4n){background:#3bb8ff;box-shadow:0 0 12px #3bb8ff;animation-delay:1.2s}
+@keyframes tw{from{opacity:.35}to{opacity:1}}
+.xmas .snow{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(3px 3px at 20px 30px,#fff,transparent),radial-gradient(2px 2px at 120px 80px,#fff,transparent),radial-gradient(3px 3px at 220px 150px,#fffd,transparent),radial-gradient(2px 2px at 300px 40px,#fff,transparent),radial-gradient(2px 2px at 60px 200px,#fffc,transparent);background-size:340px 260px;animation:snow 14s linear infinite;opacity:.8}
+@keyframes snow{from{background-position:0 0}to{background-position:60px 520px}}
+@media (prefers-reduced-motion:reduce){.xmas .snow,.xmas .lights i{animation:none}}
+.xin{position:relative;max-width:720px;margin:0 auto;padding:12px 16px}
+.xmas .back{background:#ffffff1f;border-color:#ffffff55;color:#fff}
+.xmas h2{font-family:Georgia,serif;font-size:34px;line-height:1.1;margin:18px 0 6px;text-shadow:0 2px 12px #0008}
+.xmas h2 em{color:#ffd23b;font-style:italic}
+.xmas .lead{margin:0 0 14px;opacity:.92}
+.order{background:linear-gradient(135deg,#b3122e,#e2384d);border:2px dashed #ffd23b;border-radius:18px;padding:14px 16px;margin:10px 0 18px;box-shadow:0 10px 26px #0006}
+.order b{font-size:18px;display:block;margin-bottom:4px}
+.xmas h3{font-family:Georgia,serif;font-size:22px;margin:22px 0 10px}
+.xgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:560px){.xgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.xgrid a{position:relative;display:block;border-radius:16px;overflow:hidden;aspect-ratio:9/14;border:3px solid #ffd23b;box-shadow:0 8px 20px #0007;color:#fff;text-decoration:none}
+.xgrid img{width:100%;height:100%;object-fit:cover}
+.xgrid .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 10px 10px;background:linear-gradient(transparent,#000c)}
+.xgrid .cap b{display:block;font-size:14px}.xgrid .cap small{opacity:.85;font-size:12px}
+.xgrid .rb{position:absolute;top:8px;left:8px;background:#b3122e;border-radius:99px;padding:3px 9px;font-size:11px;font-weight:800}
+.xmas .note{color:#ffffffcc}
+.soonreel{margin-top:10px;background:#fff4cc;color:#4a3b00;border:2px dashed #f0c400;border-radius:12px;padding:8px 10px;font-weight:700;font-size:14px}
+.socials.mini{margin-top:8px;gap:6px}.socials.mini a{padding:4px 8px 4px 6px}.socials.mini small{display:none}
+.xmas .share .sl{color:#4a3b00}
+</style>
+<section class="xmas" id="xmas" hidden></section>
 <section class="detail" id="detail" hidden></section>
 <footer class="wrap" style="padding-bottom:28px">Rinal's Travel Journey · links open in a new tab</footer>
 
@@ -209,7 +260,7 @@ const plain=t=>String(t).replace(/\*/g,"");
 const city=p=>p.split(",")[0].replace(/^Old /,"").trim();
 const socials=()=>CH.map(([k,n,h,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${ICON[k]}<span class="sn"><b>${esc(h)}</b><small>${esc(n)}</small></span></a>`).join("");
 function shareBar(url,text){const u=encodeURIComponent(url),t=encodeURIComponent(text+" "+url);
- return `<div class="share"><span class="sl">Share ${url.includes("#")&&!/#(yt|ig|tt|fb)$/.test(url)?"this look":"this page"}</span>
+ return `<div class="share"><span class="sl">Share ${url.includes("#")&&!/#(yt|ig|tt|fb|christmas)$/.test(url)?"this look":"this page"}</span>
  <button type="button" class="sb" data-copy="${esc(url)}">${SI.copy}<span>Copy link</span></button>
  <a class="sb" href="https://wa.me/?text=${t}" target="_blank" rel="noopener">${SI.wa}<span>WhatsApp</span></a>
  <a class="sb" href="https://www.facebook.com/sharer/sharer.php?u=${u}" target="_blank" rel="noopener">${SI.fb}<span>Facebook</span></a>
@@ -233,7 +284,7 @@ const showMore=()=>{if(canShare())document.querySelectorAll(".more-share").forEa
 document.querySelector("[data-socials]").innerHTML=socials();
 document.getElementById("homeShare").innerHTML=shareBar(PAGE_URL+(src?"#"+src:""),"Shop Rinal's travel looks:");showMore();
 const PAGE=12;let shown=PAGE,place="All";
-function chips(){const cs=["All",...new Set(LOOKS.map(l=>city(l.place)))];const el=document.getElementById("chips");el.hidden=cs.length<3;
+function chips(){const cs=["All",...new Set(LOOKS.map(l=>city(l.place)).filter(Boolean))];const el=document.getElementById("chips");el.hidden=cs.length<3;
  el.innerHTML=cs.map(c=>`<button data-c="${esc(c)}" aria-pressed="${c===place}">${esc(c)}</button>`).join("")}
 function home(){
   const q=document.getElementById("q").value.trim().toLowerCase();
@@ -255,6 +306,7 @@ function lbClose(){document.getElementById("lb").hidden=true}
 document.addEventListener("keydown",e=>{const b=document.getElementById("lb");if(!b||b.hidden)return;if(e.key==="Escape")lbClose();if(e.key==="ArrowRight")lbStep(1);if(e.key==="ArrowLeft")lbStep(-1)});
 function photoStrip(l){const p=l.photos||[];window._gal=p;if(!p.length)return "";
  return `<div class="galt">More photos of this look · tap to enlarge</div><div class="gal">${p.map((s,i)=>`<button onclick="lbOpen(${i})" aria-label="Enlarge photo ${i+1}"><img src="${esc(s)}-t.webp" alt="Rinal wearing this look, photo ${i+1}" loading="lazy"></button>`).join("")}</div>`}
+function reelWhen(t){try{return new Date(t).toLocaleString("en-US",{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"America/Chicago",timeZoneName:"short"})}catch(e){return t}}
 function detail(l){
   const w=[["yt","Watch on YouTube",l.youtube],["ig","Watch on Instagram",l.instagram],["tt","Watch on TikTok",l.tiktok]].filter(x=>x[2]);
   const ex=l.items.some(i=>i.match==="exact"),si=l.items.some(i=>i.match!=="exact");
@@ -262,18 +314,40 @@ function detail(l){
   document.getElementById("detail").innerHTML=`
    <a class="back" href="${src?"#"+src:"#"}">← All looks</a>
    <div class="dhead"><img src="${esc(l.photo)}" alt="Rinal wearing this look" ${(l.photos||[]).length?'class="zoom" onclick="lbOpen(0)"':""}><div><div class="meta">${esc(l.place)} · ${esc(fmt(l.date))}</div><h2>${ttl(l.title)}</h2>
-     ${w.length?`<div class="watch">${w.map(([k,n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg>${esc(n)}</a>`).join("")}</div>`:""}</div></div>
+     ${!w.length?`<div class="soonreel">🎬 Reel coming soon${l.reel_at?" ("+esc(reelWhen(l.reel_at))+")":""}! Stay tuned on my socials 👇</div><nav class="socials mini">${socials()}</nav>`:""}${w.length?`<div class="watch">${w.map(([k,n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg>${esc(n)}</a>`).join("")}</div>`:""}</div></div>
    ${photoStrip(l)}
    ${shareBar(PAGE_URL+link(l.id),"Shop this look from Rinal: "+plain(l.title)+" —")}
-   <div class="legend">${ex?'<span><b class="badge exact" style="position:static">Exact item</b> the same piece she wore</span>':""}${si?'<span><b class="badge similar" style="position:static">Similar style</b> a close look-alike</span>':""}</div>
+   <div class="legend">${ex?'<span><b class="badge exact" style="position:static">Exact item</b> the same piece she wore</span>':""}${si?'<span><b class="badge similar" style="position:static">Similar style</b> my curated look-alike pick</span>':""}${l.items.some(i=>i.far)?'<span><b class="badge loose" style="position:static">Loose match</b> my personal curated pick, not exact</span>':""}</div>${si?'<p class="cur">💕 Similar and loose-match items are my personal curated picks for you. Even if it isn\'t the perfect match, you\'ll look your best, my bestie!</p>':""}
    <ul class="grid">${l.items.map(i=>`<li>${i.soon?'<div class="soonw">':`<a href="${href(i)}" target="_blank" rel="sponsored nofollow noopener">`}<div class="ph">${i.img?`<img src="${esc(i.img)}" alt="${esc(i.name)}${i.ai?" (AI illustration)":""}" loading="lazy">`:`<div class="noimg">${esc(i.kind)}</div>`}${i.ai?'<span class="aipill">AI image</span>':""}<span class="badge ${i.match==="exact"?"exact":"similar"}">${i.match==="exact"?"Exact item":"Similar style"}</span>${i.far?'<span class="badge loose" style="bottom:auto;top:8px">Loose match</span>':""}</div><div class="tx"><div class="k">${esc(i.kind)}</div><div class="n">${esc(i.name)}</div><span class="go">${i.soon?"Link coming soon":"Shop at "+esc(i.store||"Amazon")}</span></div>${i.soon?"</div>":"</a>"}${also(l,i)}</li>`).join("")}</ul>
-   <p class="sim">Photos show Rinal's own outfit. As an Amazon Associate and a ShopMy creator, Rinal earns from qualifying purchases (#ad).</p>
+   <p class="sim">Photos show Rinal's own outfit. Similar and loose-match items are her personal curated picks. As an Amazon Associate and a ShopMy creator, Rinal earns from qualifying purchases (#ad).</p>
    <a class="back allend" href="${src?"#"+src:"#"}">← See all looks</a>
    <div class="follow"><h3>Follow for more looks</h3><nav class="socials">${socials()}</nav></div>`;showMore();
 }
+const XMAS_IDS=["galleria-candy-stripe-peplum","candy-cane-stripes","christmas-couple-piggyback","christmas-floral-jumpsuit","christmas-eve-merry-sweatshirt","christmas-day-velvet","christmas-eve-plaid-pajamas","christmas-fair-isle-pajamas","christmas-garland-outfit","nyc-christmas-faux-fur","christmas-lights-black-coat","holiday-train-show-floral-skirt","holiday-lights-teddy-coat","first-snow-fair-isle"];
+const NY_IDS=["new-year-off-shoulder","birthday-31-sequin"];
+function xcards(ids){const ls=ids.map(i=>LOOKS.find(l=>l.id===i)).filter(Boolean);return ls.map(l=>`<a href="${link(esc(l.id))}"><img src="${esc(l.thumb||l.photo)}" alt="" loading="lazy">${(l.youtube||l.instagram||l.tiktok)?'<span class="rb">▶ Watch the reel</span>':'<span class="rb">🎬 Reel coming soon</span>'}<div class="cap"><b>${esc(plain(l.title))}</b><small>${l.items.length} item${l.items.length>1?"s":""} · ${esc(city(l.place)||"")}</small></div></a>`).join("")}
+(function(){const p=["nyc-christmas-faux-fur","holiday-lights-teddy-coat","new-year-off-shoulder","christmas-lights-black-coat","birthday-31-sequin","christmas-fair-isle-pajamas"].map(i=>LOOKS.find(l=>l.id===i)).filter(Boolean).slice(0,4);const g=document.getElementById("xg");if(g)g.innerHTML=p.map(l=>`<img src="${esc(l.thumb||l.photo)}" alt="">`).join("")})();
+(function(){const h=document.getElementById("morehint");if(!h)return;h.addEventListener("click",e=>{e.preventDefault();document.getElementById("reels").scrollIntoView({behavior:"smooth"})});const f=()=>h.classList.toggle("off",scrollY>document.getElementById("reels").offsetTop-400||document.getElementById("home").hidden);addEventListener("scroll",f,{passive:true});addEventListener("hashchange",()=>setTimeout(f,50));f()})();
+function xmasPage(){
+ const ny=xcards(NY_IDS);
+ document.getElementById("xmas").innerHTML=`<div class="lights">${"<i></i>".repeat(14)}</div><div class="snow"></div><div class="xin">
+ <a class="back" href="${src?"#"+src:"#"}">← All looks</a>
+ <h2>🎄 Christmas &amp; <em>New Year's</em> looks</h2>
+ <p class="lead">Every festive outfit from my reels, in one place. Tap a look to watch the reel and shop every piece. ✨</p>
+ <div class="order"><b>🎁 Order early, bestie!</b>Holiday shipping gets busy, so order now to get your outfit before your Christmas events and New Year's Eve parties. Check the delivery date at checkout. 🚚</div>
+ <h3>🎅 Christmas looks</h3><div class="xgrid">${xcards(XMAS_IDS)}</div>
+ ${ny?`<h3>🥂 New Year's party looks</h3><div class="xgrid">${ny}</div>`:""}
+ <p class="cur" style="margin-top:18px">💕 Many pieces are my personal curated picks (Similar style or Loose match). Even if it isn't the perfect match, you'll look your best, my bestie!</p>
+ <p class="note">As an Amazon Associate and a ShopMy creator, Rinal earns from qualifying purchases made through these links, at no extra cost to you. Links are paid links (#ad).</p>
+ ${shareBar(PAGE_URL+"#christmas","Rinal's Christmas & New Year's looks:")}
+ </div>`;showMore();
+}
 function route(){
-  const id=parseHash(),l=LOOKS.find(x=>x.id===id);
-  document.getElementById("home").hidden=!!l;document.getElementById("hero").hidden=!!l;document.getElementById("detail").hidden=!l;
+  const isX=/^#?(christmas|xmas|holiday)$/i.test(location.hash.replace(/^#(yt|ig|tt|fb)-/,"#"));
+  const id=isX?"":parseHash(),l=LOOKS.find(x=>x.id===id);
+  document.getElementById("xmas").hidden=!isX;
+  document.getElementById("home").hidden=!!l||isX;document.getElementById("hero").hidden=!!l||isX;document.getElementById("detail").hidden=!l;
+  if(isX){xmasPage();document.title="Christmas & New Year's looks · Shop Rinal's Looks";window.scrollTo(0,0);return}
   if(l){detail(l);document.title=plain(l.title)+" · Shop Rinal's Looks";window.scrollTo(0,0)}else{document.title="Shop Rinal's Looks";chips();home()}
 }
 document.getElementById("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;place=b.dataset.c;shown=PAGE;chips();home()});
@@ -304,5 +378,6 @@ route();
  window.addEventListener('hashchange',function(){window.dataLayer.push({event:'look_view',look_id:(location.hash||'').replace(/^#(ig-)?/,'')||'home',page_path:location.pathname+location.hash})});
 })();
 </script>
+
 </body>
 </html>
