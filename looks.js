@@ -1,5 +1,28 @@
 // One entry per published reel/look. match: "exact" (the same item she wore) or "similar". store defaults to Amazon.
 window.LOOKS=[
+{id:"christmas-lights-pink-puffer",date:"2026-12-17",place:"Christmas lights, Fort Worth, Texas",photo:"img/look-christmas-lights-pink-puffer.webp",photos:[],
+  title:"Pink puffer under the *Christmas lights*",youtube:"",instagram:"",tiktok:"",
+  items:[
+   {kind:"Puffer",name:"Columbia Amaze Puff hooded down puffer jacket (choose Mineral Pink)",url:"https://go.shopmy.us/p-123135931",store:"Macy's",img:"img/p/x20-columbia.webp",match:"similar"},
+   {kind:"Headband",name:"Disney x BaubleBar Minnie Mouse \"Winter Vibes\" holiday ear headband",url:"https://go.shopmy.us/p-123129794",store:"Disney Store",img:"img/p/x20-ears.webp",match:"similar"}]},
+{id:"white-mountain-blue-parka",date:"2024-01-15",place:"White Mountains, New Hampshire",photo:"img/look-white-mountain-blue-parka.webp",photos:[],
+  title:"Fur-hood *parka* weather",youtube:"",instagram:"",tiktok:"",
+  items:[
+   {kind:"Parka",name:"GUESS hooded faux-fur-lined puffer coat (same brand; sold in black only)",url:"https://go.shopmy.us/p-123136520",store:"Macy's",img:"img/p/x22-guess.webp",match:"similar"},
+   {kind:"Parka",name:"The North Face Arctic hooded faux-fur-trim parka, navy (closest blue)",url:"https://go.shopmy.us/p-123130115",store:"Macy's",img:"img/p/x22-parka.webp",match:"similar"}]},
+{id:"december-navy-quarter-zip",date:"2026-12-11",place:"Godley, Texas",photo:"img/look-december-navy-quarter-zip.webp",photos:[],
+  title:"Easy December *errands* outfit",youtube:"",instagram:"",tiktok:"",
+  items:[
+   {kind:"Quarter-zip",name:"Sweaty Betty Revive half-zip sweatshirt, navy",url:"https://go.shopmy.us/p-119497116",store:"Zappos",img:"img/p/x11-top.webp",match:"similar"},
+   {kind:"Leggings",name:"Nike One seamless-front high-waisted leggings, black",url:"https://go.shopmy.us/p-119500445",store:"JD Sports",img:"img/p/x11-leggings.webp",match:"similar"},
+   {kind:"Sneakers",name:"New Balance FuelCell Rebel v5, pink lemonade (coral)",url:"https://go.shopmy.us/p-119500384",store:"Zappos",img:"img/p/x11-shoes.webp",match:"similar"},
+   {kind:"Shades",name:"INDY Aura sunglasses, black",url:"https://go.shopmy.us/p-116242891",store:"INDY Sunglasses",img:"img/p/p-ws-sun.webp",match:"similar"}]},
+{id:"christmas-day-velvet",date:"2023-12-25",place:"Christmas Day at home",photo:"img/look-christmas-day-velvet.webp",photos:[],
+  title:"The *Christmas Day* dress",youtube:"",instagram:"",tiktok:"",
+  items:[
+   {kind:"Dress",name:"Lulus Gorgeous Darling burgundy floral velvet mini dress (closest match: the exact Macy's dress is no longer sold)",url:"https://go.shopmy.us/p-118900866",store:"Lulus",img:"img/p/x5-dress.webp",match:"similar"},
+   {kind:"Tights",name:"White House Black Market sheer black tights",url:"https://go.shopmy.us/p-118900970",store:"White House Black Market",img:"img/p/x5-tights.webp",match:"similar"},
+   {kind:"Boots",name:"Sam Edelman Porter knee high boot, black",url:"https://go.shopmy.us/p-118901163",store:"Social Threads",img:"img/p/x5-boots.webp",match:"similar"}]},
  {id:"christmas-eve-plaid-pajamas",date:"2023-12-24",place:"At home",photo:"img/look-christmas-eve-plaid-pajamas.webp",photos:[],
   title:"Christmas Eve *plaid* PJs",youtube:"",instagram:"",tiktok:"",
   items:[
@@ -65,8 +88,8 @@ window.LOOKS=[
  {id:"floral-sweetheart-dress",date:"2026-11-30",place:"",photo:"img/look-nov30.webp",photos:[],
   title:"So *grateful*",youtube:"",instagram:"https://www.instagram.com/reel/DgY2010R4JD/",tiktok:"",
   items:[
-    {kind:"Dress",name:"Floral Sweetheart Midi Dress",url:"https://go.shopmy.us/p-117957418",store:"Lady Black Tie",img:"img/p/b17-p-117957418.webp",match:"similar"},
-    {kind:"Bag",name:"Delfina Chain Crossbody Bag, brown",url:"https://go.shopmy.us/p-117957493",store:"Charles & Keith",img:"img/p/b17-p-117957493.webp",match:"similar"}
+    {kind:"Dress",name:"Alex & Sophia sweetheart corset-bodice midi dress, floral print top to bottom, pink",url:"https://go.shopmy.us/p-123148029",store:"Macy's",img:"img/p/x24-floral.webp",match:"similar"},
+    {kind:"Bag",name:"Charles & Keith Delfina chain shoulder bag, brown (similar to her Louis Vuitton chain pochette; LV isn't sold through ShopMy)",url:"https://go.shopmy.us/p-117957493",store:"Charles & Keith",img:"img/p/b17-p-117957493.webp",match:"similar"}
   ]},
  {id:"miami-blue-tank",date:"2026-12-04",place:"Miami Beach, Florida",photo:"img/look-miami.webp",photos:["img/g/miami-walk","img/g/miami-palm","img/g/miami-beach"],
   title:"Real-life *GTA 6* in Miami",youtube:"https://youtube.com/shorts/JBFcQGYsKB0",instagram:"https://www.instagram.com/reel/DgiZTZGB2oV/",tiktok:"https://www.tiktok.com/@rinal.christian4/video/7715524961690979615",
@@ -276,7 +299,7 @@ window.LOOKS=[
  {id:"christmas-fair-isle-pajamas",date:"2025-11-28",place:"At home",photo:"img/look-christmas-fair-isle-pajamas.webp",photos:["img/g/christmas-fair-isle-pajamas-1","img/g/christmas-fair-isle-pajamas-2","img/g/christmas-fair-isle-pajamas-3"],
   title:"Feeling the *Christmas* magic",youtube:"",instagram:"https://www.instagram.com/p/DRlHVl7kd-g/",tiktok:"",batch:3,
   items:[
-   {kind:"Pajamas",name:"Eberjey Red Holly Print Pajama Set",url:"https://go.shopmy.us/p-117701772",store:"Zappos",img:"img/p/b15-p-117701772.webp",match:"similar"}]},
+   {kind:"Pajamas",name:"Holiday Lane women's deer Fair Isle cotton pajama set, red/white, long sleeves and long pants (choose Deer Fairisle)",url:"https://go.shopmy.us/p-123147588",store:"Macy's",img:"img/p/x23-fairisle.webp",match:"similar"}]},
  {id:"pumpkin-patch-stripes",date:"2025-10-25",place:"Pumpkin patch, New York",photo:"img/look-pumpkin-patch-stripes.webp",photos:["img/g/pumpkin-patch-stripes-1","img/g/pumpkin-patch-stripes-2","img/g/pumpkin-patch-stripes-3","img/g/pumpkin-patch-stripes-4"],
   title:"Pumpkin spice and *apple* crisps",youtube:"",instagram:"https://www.instagram.com/p/DQP_y-Qkcno/",tiktok:"",batch:3,
   items:[
