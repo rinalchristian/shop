@@ -1,5 +1,62 @@
 // One entry per published reel/look. match: "exact" (the same item she wore) or "similar". store defaults to Amazon.
 window.LOOKS=[
+ {id:"christmas-eve-plaid-pajamas",date:"2023-12-24",place:"At home",photo:"img/look-christmas-eve-plaid-pajamas.webp",photos:[],
+  title:"Christmas Eve *plaid* PJs",youtube:"",instagram:"",tiktok:"",
+  items:[
+   {kind:"Pajama pants",name:"Wondershop Holiday Classic Plaid matching family pajama pants, red/black",url:"https://go.shopmy.us/p-119500516",store:"Target",img:"img/p/x12-pants.webp",match:"similar"},
+   {kind:"Top",name:"Express fitted ribbed crew neck long-sleeve tee (choose Black)",url:"https://go.shopmy.us/p-119500634",store:"Express",img:"img/p/x12-tee.webp",match:"similar"},
+   {kind:"Santa hat",name:"Northlight 16-inch plush Santa hat, red/white",url:"https://go.shopmy.us/p-119500577",store:"Macy's",img:"img/p/x12-hat.webp",match:"similar"}]},
+ {id:"shaggy-faux-fur-try-on",date:"2025-12-14",place:"Connecticut",photo:"img/look-shaggy-faux-fur-try-on.webp",photos:[],
+  title:"Camel or *burgundy*?",youtube:"",instagram:"",tiktok:"",
+  items:[
+   {kind:"Coat",name:"VICI Maevyn shaggy faux fur jacket, cream",url:"https://go.shopmy.us/p-119501292",store:"VICI",img:"img/p/x13-camel.webp",match:"similar"},
+   {kind:"Coat",name:"Wild Fable shaggy faux fur jacket, burgundy",url:"https://go.shopmy.us/p-119501326",store:"Target",img:"img/p/x13-burgundy.webp",match:"similar"},
+   {kind:"Leggings",name:"Nike One seamless-front high-waisted leggings, black",url:"https://go.shopmy.us/p-119500445",store:"JD Sports",img:"img/p/x11-leggings.webp",match:"similar"}]},
+ {id:"christmas-garland-outfit",date:"2025-11-28",place:"At home",photo:"img/look-christmas-garland-outfit.webp",photos:[],
+  title:"When the garland *is* the outfit",youtube:"",instagram:"",tiktok:"",
+  items:[
+   {kind:"Garland",name:"Wondershop 18' pre-lit pine garland with LED lights",url:"https://go.shopmy.us/p-119501373",store:"Target",img:"img/p/x14-garland.webp",match:"similar"},
+   {kind:"Top",name:"Express fitted ribbed crew neck long-sleeve tee (choose Black)",url:"https://go.shopmy.us/p-119500634",store:"Express",img:"img/p/x12-tee.webp",match:"similar"},
+   {kind:"Pants",name:"Express high waisted pleated wide leg trouser, cream",url:"https://go.shopmy.us/p-119501430",store:"Express",img:"img/p/x14-pants.webp",match:"similar"}]},
+ {id:"galleria-candy-stripe-peplum",date:"2026-12-12",place:"Galleria Dallas, Texas",photo:"img/look-galleria-candy-stripe-peplum.webp",photos:[],
+  title:"Candy-cane stripes at the *tallest indoor tree*",youtube:"",instagram:"",tiktok:"",
+  items:[
+   {kind:"Top",name:"VICI Bimini striped peplum top, red/white",url:"https://go.shopmy.us/p-119491841",store:"VICI",img:"img/p/x10-top.webp",match:"similar"},
+   {kind:"Pants",name:"Lands' End high rise slim flare pants, black",url:"https://go.shopmy.us/p-119492623",store:"Lands' End",img:"img/p/x10-pants.webp",match:"similar"},
+   {kind:"Heels",name:"Sam Edelman Bianka cap-toe slingback pump, beige/black",url:"https://go.shopmy.us/p-119492202",store:"Sam Edelman",img:"img/p/x10-shoes.webp",match:"similar"},
+   {kind:"Bag",name:"Madewell buckle-strap rectangular shoulder bag, black",url:"https://go.shopmy.us/p-119492301",store:"Madewell",img:"img/p/x10-bag.webp",match:"similar"},
+   {kind:"Bag charm",name:"Lauren Ralph Lauren shearling pom-pom bag charm, red",url:"https://go.shopmy.us/p-119492374",store:"Dillard's",img:"img/p/x10-charm.webp",match:"similar"}]},
+ {id:"brooklyn-bridge-teddy-coat",date:"2023-12-23",place:"Brooklyn Bridge, New York",photo:"img/look-brooklyn-bridge-teddy-coat.webp",photos:[],
+  title:"Warm *and* cute on the Brooklyn Bridge",youtube:"",instagram:"",tiktok:"",
+  items:[
+   {kind:"Coat",name:"dh New York Noah faux shearling jacket, ivory",url:"https://go.shopmy.us/p-118904847",store:"Saks Fifth Avenue",img:"img/p/x6-coat.webp",match:"similar"},
+   {kind:"Beanie",name:"UGG cable knit pom beanie, cream",url:"https://go.shopmy.us/p-118904957",store:"DSW",img:"img/p/x6-beanie.webp",match:"similar"},
+   {kind:"Jeans",name:"Levi's 721 high rise skinny jeans, black",url:"https://go.shopmy.us/p-118901404",store:"Dillard's",img:"img/p/x6-jeans.webp",match:"similar"},
+   {kind:"Boots",name:"The North Face Shellista VI insulated mid boot, white",url:"https://go.shopmy.us/p-119266155",store:"Nordstrom",img:"img/p/x6-boots.webp",match:"similar"}]},
+ {id:"christmas-eve-merry-sweatshirt",date:"2025-12-24",place:"At home",photo:"img/look-christmas-eve-merry-sweatshirt.webp",photos:[],
+  title:"Christmas Eve, but make it *cute*",youtube:"",instagram:"",tiktok:"",
+  items:[
+   {kind:"Sweatshirt",name:"Simply Sage Market Christmas tree sparkle sweatshirt, forest green",url:"https://go.shopmy.us/p-118907626",store:"Nordstrom",img:"img/p/x7-sweatshirt.webp",match:"similar"},
+   {kind:"Pajama pants",name:"Pact organic cotton flannel sleep pant, red plaid",url:"https://go.shopmy.us/p-118907460",store:"Nordstrom",img:"img/p/x7-pants.webp",match:"similar"}]},
+ {id:"faneuil-hall-brown-jacket",date:"2025-11-22",place:"Faneuil Hall, Boston",photo:"img/look-faneuil-hall-brown-jacket.webp",photos:[],
+  title:"Boston in *November*",youtube:"",instagram:"",tiktok:"",
+  items:[
+   {kind:"Jacket",name:"Thread & Supply Brenda faux suede shirt jacket, chestnut brown",url:"https://go.shopmy.us/p-119266304",store:"Nordstrom",img:"img/p/x9-jacket.webp",match:"similar"},
+   {kind:"Jeans",name:"Levi's Ribcage high waist flare jeans",url:"https://go.shopmy.us/p-119266414",store:"Nordstrom",img:"img/p/x9-flare.webp",match:"similar"},
+   {kind:"Boots",name:"Nordstrom Darian water resistant Chelsea boot, brown suede",url:"https://go.shopmy.us/p-119266508",store:"Nordstrom",img:"img/p/x9-boots.webp",match:"similar"}]},
+ {id:"candy-cane-stripes",date:"2026-12-10",place:"Newport, Rhode Island",photo:"img/look-candy-cane-stripes.webp",photos:[],
+  title:"The easiest *Christmas* outfit",youtube:"",instagram:"",tiktok:"",
+  items:[
+   {kind:"Shirt",name:"Red Stripe Adair Boyfriend Shirt",url:"https://go.shopmy.us/p-118401259",store:"Tuckernuck",img:"img/p/x1-shirt.webp",match:"similar"},
+   {kind:"Leggings",name:"Spanx Faux Leather Leggings",url:"https://go.shopmy.us/p-118401650",store:"Macy's",img:"img/p/x1-leggings.webp",match:"similar"},
+   {kind:"Sneakers",name:"Skechers D'Lites Biggest Fan, black/white",url:"https://go.shopmy.us/p-118401712",store:"Zappos",img:"img/p/x1-sneakers.webp",match:"similar"},
+   {kind:"Bag",name:"Michael Kors Bryant chain crossbody, black",url:"https://go.shopmy.us/p-118401544",store:"Dillard's",img:"img/p/x1-bag.webp",match:"similar"}]},
+ {id:"cog-railway-puffer",date:"2026-12-10",place:"Mount Washington Cog Railway, New Hampshire",photo:"img/look-cog-railway-puffer.webp",photos:[],
+  title:"Snow day on the *Cog Railway*",youtube:"",instagram:"",tiktok:"",
+  items:[
+   {kind:"Coat",name:"Tahari Dana hooded faux-fur trim puffer coat",url:"https://go.shopmy.us/p-118401772",store:"Bloomingdale's",img:"img/p/x1-coat.webp",match:"similar"},
+   {kind:"Jeans",name:"Good American Always Fits Good Legs skinny jeans",url:"https://go.shopmy.us/p-118401901",store:"Good American",img:"img/p/x1-jeans.webp",match:"similar"},
+   {kind:"Boots",name:"Dr. Martens 1460 Bex black leather boots",url:"https://go.shopmy.us/p-118401832",store:"SSENSE",img:"img/p/x1-boots.webp",match:"similar"}]},
  {id:"christmas-couple-piggyback",date:"2026-12-07",place:"At home",photo:"img/look-dec7.webp",photos:[],
   title:"Forever and *ever*",youtube:"",instagram:"https://www.instagram.com/reel/DgqqP5vR0SD/",tiktok:"https://www.tiktok.com/@rinal.christian4/video/7717067022143655199",
   items:[
